@@ -1,0 +1,10 @@
+public class main {
+    public static void main(String[]args){
+        int[]ids = {101, 204, 505, 304};
+        for (int id : ids){
+            if(id == 505){
+                System.out.println("student found");
+            }
+        }
+    }
+}

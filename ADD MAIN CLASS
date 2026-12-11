@@ -1,0 +1,18 @@
+class Main {
+  
+    public static void main(String[] args) {
+        int num1=10;
+        int num2=15;
+        int sum= num1+num2;
+        int sub= num1-num2;
+        int mul= num1*num2;
+        int div= num1/num2;
+        System.out.println("the sum is:"+sum);
+        System.out.println("the sub is:"+sub);
+        System.out.println("the mul is:"+mul);
+          System.out.println("the div is:"+div);
+      
+
+    
+}
+}
